@@ -7,18 +7,25 @@ lang: en
 
 title: Data Fields for Congestion Measurement
 abbrev: CM
-docname: draft-shi-ippm-congestion-measurement-data-latest
+docname: draft-shi-bpm-congestion-measurement-data-latest
 obsoletes:
 updates:
 
 area: "Operations and Management"
-workgroup: "IP Performance Measurement"
+workgroup: "Benchmarking & Performance Measurements"
 
 kw:
   - Congestion Measurement
 
 author:
  -
+  ins: P. Volpato
+  name: Paolo Volpato
+  organization: Huawei
+  email: paolo.volpato@huawei.com
+  city: Vimodrone (Milan)
+  country: Italy
+-
   ins: G. Fioccola
   name: Giuseppe Fioccola
   organization: Huawei
