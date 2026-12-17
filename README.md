@@ -2,10 +2,10 @@
 
 This is the working area for the individual Internet-Draft, "Data Fields for Congestion Measurement".
 
-* [Editor's Copy](https://VMatrix1900.github.io/draft-ccwg-advanced-ecn/#go.draft-shi-ippm-congestion-measurement-data.html)
-* [Datatracker Page](https://datatracker.ietf.org/doc/draft-shi-ippm-congestion-measurement-data)
-* [Individual Draft](https://datatracker.ietf.org/doc/html/draft-shi-ippm-congestion-measurement-data)
-* [Compare Editor's Copy to Individual Draft](https://VMatrix1900.github.io/draft-ccwg-advanced-ecn/#go.draft-shi-ippm-congestion-measurement-data.diff)
+* [Editor's Copy](https://VMatrix1900.github.io/draft-ccwg-advanced-ecn/#go.draft-shi-bpm-congestion-measurement-data.html)
+* [Datatracker Page](https://datatracker.ietf.org/doc/draft-shi-bpm-congestion-measurement-data)
+* [Individual Draft](https://datatracker.ietf.org/doc/html/draft-shi-bpm-congestion-measurement-data)
+* [Compare Editor's Copy to Individual Draft](https://VMatrix1900.github.io/draft-ccwg-advanced-ecn/#go.draft-shi-bpm-congestion-measurement-data.diff)
 
 
 ## Contributing
