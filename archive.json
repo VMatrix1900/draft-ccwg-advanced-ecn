@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-17T05:36:20.510387+00:00",
+  "timestamp": "2026-12-20T04:42:25.837452+00:00",
   "repo": "VMatrix1900/draft-ccwg-advanced-ecn",
   "labels": [
     {
@@ -457,7 +457,7 @@
       "id": "PR_kwDOJ5xDNM7R2lFQ",
       "title": "upstream merge template repository",
       "url": "https://github.com/VMatrix1900/draft-ccwg-advanced-ecn/pull/13",
-      "state": "OPEN",
+      "state": "MERGED",
       "author": "VMatrix1900",
       "authorAssociation": "OWNER",
       "assignees": [],
@@ -466,17 +466,19 @@
       ],
       "body": "Merge https://github.com/martinthomson/internet-draft-template 92e42e9",
       "createdAt": "2026-04-13T02:56:27Z",
-      "updatedAt": "2026-04-13T02:56:28Z",
+      "updatedAt": "2026-12-17T07:26:15Z",
       "baseRepository": "VMatrix1900/draft-ccwg-advanced-ecn",
       "baseRefName": "main",
       "baseRefOid": "75224240eb2be066ee516c6cb3ed11fd78390037",
       "headRepository": "VMatrix1900/draft-ccwg-advanced-ecn",
       "headRefName": "chore/template_sync_92e42e9",
       "headRefOid": "f8fb57a0b31041e4dcf53e43e8e88213053cfe31",
-      "closedAt": null,
-      "mergedAt": null,
-      "mergedBy": null,
-      "mergeCommit": null,
+      "closedAt": "2026-12-17T07:26:14Z",
+      "mergedAt": "2026-12-17T07:26:14Z",
+      "mergedBy": "giuseppefioccola",
+      "mergeCommit": {
+        "oid": "d6f61d2937717451bc74c8543e0ae9bad93f3cf1"
+      },
       "comments": [],
       "reviews": []
     }
